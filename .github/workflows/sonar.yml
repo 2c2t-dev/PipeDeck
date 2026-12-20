@@ -96,5 +96,5 @@ jobs:
         if: failure()
         run: tail -n 50 /tmp/runtime/logs/*.log
 
-      - uses: SonarSource/sonarqube-scan-action@v8
+      - uses: SonarSource/sonarqube-scan-action@v9
         if: env.SONAR_TOKEN != '' && env.SONAR_HOST_URL != ''
